@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragmath"
+version = "0.1.0"
+description = "RAG chatbot for explaining math formulas and theorems"
+authors = [{name = "kh4ng"}]
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["RAG", "math", "FAISS", "LLM"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ragmath*"]
+
+[project.scripts]
+rag-cli = "ragmath.cli:cli"

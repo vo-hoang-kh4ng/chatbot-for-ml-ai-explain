@@ -1,0 +1,30 @@
+{
+  "criteria": [
+    {
+      "name": "Độ Chính xác Toán học",
+      "description": "Thông tin công thức, định lý có sai sót không?",
+      "scale": 5
+    },
+    {
+      "name": "Tính Toàn diện",
+      "description": "Câu trả lời có giải thích đầy đủ các thành phần không?",
+      "scale": 5
+    },
+    {
+      "name": "Độ Dễ hiểu (Clarity)",
+      "description": "Ngôn ngữ có trực quan, dễ tiếp cận không?",
+      "scale": 5
+    },
+    {
+      "name": "Tính Sư phạm (Flow)",
+      "description": "Có trình bày từng bước, logic rõ ràng không?",
+      "scale": 5
+    },
+    {
+      "name": "Chất lượng Ví dụ",
+      "description": "Ví dụ minh họa có phù hợp và giúp làm rõ khái niệm không?",
+      "scale": 5
+    }
+  ],
+  "instructions": "Đánh giá mỗi phản hồi theo thang 1-5 trên từng tiêu chí. Tổng hợp điểm trung bình để so sánh cấu hình RAG."
+}
